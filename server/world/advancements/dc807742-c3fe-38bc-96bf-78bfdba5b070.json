@@ -89,6 +89,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/pumpkin_seeds": {
+    "criteria": {
+      "has_pumpkin": "2026-04-06 17:22:05 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/crafting_table": {
     "criteria": {
       "has_planks": "2026-03-31 13:58:05 +0000"
@@ -140,6 +146,12 @@
   "minecraft:recipes/combat/golden_sword": {
     "criteria": {
       "has_gold_ingot": "2026-03-31 17:00:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_leggings": "2026-04-06 16:37:38 +0000"
     },
     "done": true
   },
@@ -218,6 +230,12 @@
   "minecraft:recipes/misc/pink_dye_from_red_bonemeal": {
     "criteria": {
       "has_red_dye": "2026-03-31 14:11:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/summon_wither": {
+    "criteria": {
+      "summoned": "2026-04-07 16:27:56 +0000"
     },
     "done": true
   },
@@ -315,6 +333,12 @@
     },
     "done": true
   },
+  "minecraft:adventure/summon_iron_golem": {
+    "criteria": {
+      "summoned_golem": "2026-04-06 17:22:16 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/fence_gate": {
     "criteria": {
       "has_planks": "2026-03-31 13:58:05 +0000"
@@ -372,6 +396,12 @@
   "minecraft:recipes/redstone/tnt": {
     "criteria": {
       "has_gunpowder": "2026-03-31 17:00:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/get_wither_skull": {
+    "criteria": {
+      "wither_skull": "2026-04-07 16:27:41 +0000"
     },
     "done": true
   },
@@ -452,6 +482,12 @@
   "minecraft:recipes/misc/yellow_dye_from_sunflower": {
     "criteria": {
       "has_double_plant": "2026-03-31 15:53:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/beacon": {
+    "criteria": {
+      "has_nether_star": "2026-04-07 15:07:03 +0000"
     },
     "done": true
   },
@@ -707,6 +743,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/anvil": {
+    "criteria": {
+      "has_iron_block": "2026-04-06 17:22:00 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/blue_bed_from_white_bed": {
     "criteria": {
       "has_bed": "2026-03-31 16:21:40 +0000"
@@ -866,6 +908,12 @@
   "minecraft:recipes/redstone/acacia_fence_gate": {
     "criteria": {
       "has_planks": "2026-03-31 16:40:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_slab": {
+    "criteria": {
+      "has_stone": "2026-04-06 20:45:52 +0000"
     },
     "done": true
   },
@@ -1031,6 +1079,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/stone_button": {
+    "criteria": {
+      "has_stone": "2026-04-06 20:45:52 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/iron_chestplate": {
     "criteria": {
       "has_iron_ingot": "2026-03-31 14:13:41 +0000"
@@ -1134,11 +1188,13 @@
       "birch_forest": "2026-04-02 16:04:21 +0000",
       "deep_ocean": "2026-04-01 16:51:32 +0000",
       "beaches": "2026-03-31 14:05:24 +0000",
+      "extreme_hills_with_trees": "2026-04-07 15:21:22 +0000",
       "desert_hills": "2026-03-31 16:20:37 +0000",
       "forest_hills": "2026-03-31 16:34:58 +0000",
       "plains": "2026-03-31 13:28:19 +0000",
       "savanna": "2026-03-31 16:34:46 +0000",
       "savanna_rock": "2026-03-31 17:11:26 +0000",
+      "birch_forest_hills": "2026-04-07 15:22:58 +0000",
       "ocean": "2026-03-31 14:09:41 +0000",
       "extreme_hills": "2026-04-01 20:39:49 +0000",
       "roofed_forest": "2026-04-01 20:40:23 +0000",
@@ -1201,6 +1257,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/stone_pressure_plate": {
+    "criteria": {
+      "has_stone": "2026-04-06 20:45:52 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/leather_boots": {
     "criteria": {
       "has_leather": "2026-03-31 14:02:03 +0000"
@@ -1243,6 +1305,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/food/pumpkin_pie": {
+    "criteria": {
+      "has_pumpkin": "2026-04-06 17:22:05 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/pink_wool": {
     "criteria": {
       "has_white_wool": "2026-03-31 14:04:56 +0000"
@@ -1267,9 +1335,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/lit_pumpkin": {
+    "criteria": {
+      "has_pumpkin": "2026-04-06 17:22:05 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/polished_granite": {
     "criteria": {
       "has_stone": "2026-03-31 14:26:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stonebrick": {
+    "criteria": {
+      "has_stone": "2026-04-06 20:45:52 +0000"
     },
     "done": true
   },

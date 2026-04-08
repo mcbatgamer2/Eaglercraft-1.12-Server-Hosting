@@ -35,6 +35,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/acacia_wooden_slab": {
+    "criteria": {
+      "has_planks": "2026-04-06 20:32:30 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/magenta_concrete_powder": {
     "criteria": {
       "has_gravel": "2026-03-31 20:28:51 +0000"
@@ -348,8 +354,10 @@
       "cooked_mutton": "2026-04-01 16:54:50 +0000",
       "cooked_beef": "2026-03-31 20:30:26 +0000",
       "baked_potato": "2026-04-03 16:24:02 +0000",
+      "porkchop": "2026-04-07 15:53:54 +0000",
       "potato": "2026-04-03 16:23:35 +0000",
       "bread": "2026-04-02 16:06:42 +0000",
+      "golden_apple": "2026-04-06 20:15:57 +0000",
       "rotten_flesh": "2026-04-02 21:01:55 +0000",
       "cooked_rabbit": "2026-04-01 20:41:39 +0000",
       "cooked_chicken": "2026-03-31 16:54:37 +0000"
@@ -365,6 +373,12 @@
   "minecraft:recipes/building_blocks/nether_wart_block": {
     "criteria": {
       "has_nether_wart": "2026-04-02 17:16:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/golden_carrot": {
+    "criteria": {
+      "has_gold_nugget": "2026-04-07 15:11:20 +0000"
     },
     "done": true
   },
@@ -503,6 +517,12 @@
   "minecraft:recipes/building_blocks/purple_concrete_powder": {
     "criteria": {
       "has_gravel": "2026-03-31 20:28:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/acacia_fence": {
+    "criteria": {
+      "has_planks": "2026-04-06 20:32:30 +0000"
     },
     "done": true
   },
@@ -710,6 +730,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/acacia_door": {
+    "criteria": {
+      "has_planks": "2026-04-06 20:32:30 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/orange_stained_glass": {
     "criteria": {
       "has_glass": "2026-04-02 14:47:03 +0000"
@@ -725,6 +751,12 @@
   "minecraft:adventure/root": {
     "criteria": {
       "killed_something": "2026-03-31 16:40:37 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bowl": {
+    "criteria": {
+      "has_red_mushroom": "2026-04-07 15:46:27 +0000"
     },
     "done": true
   },
@@ -796,9 +828,12 @@
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
+      "zombie_pigman": "2026-04-07 15:11:20 +0000",
       "skeleton": "2026-04-01 20:27:56 +0000",
       "husk": "2026-04-02 15:16:35 +0000",
+      "blaze": "2026-04-07 15:42:05 +0000",
       "zombie": "2026-03-31 16:45:37 +0000",
+      "cave_spider": "2026-04-07 14:33:45 +0000",
       "witch": "2026-03-31 20:39:23 +0000",
       "spider": "2026-03-31 16:46:57 +0000",
       "creeper": "2026-03-31 16:52:28 +0000",
@@ -893,6 +928,12 @@
   "minecraft:recipes/decorations/glass_pane": {
     "criteria": {
       "has_glass": "2026-04-02 14:47:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_nuggets": {
+    "criteria": {
+      "has_the_recipe": "2026-04-06 15:50:31 +0000"
     },
     "done": true
   },
@@ -995,6 +1036,12 @@
   "minecraft:recipes/misc/cyan_dye": {
     "criteria": {
       "has_lapis": "2026-04-01 20:53:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/blaze_powder": {
+    "criteria": {
+      "has_blaze_rod": "2026-04-07 15:42:26 +0000"
     },
     "done": true
   },
@@ -1127,6 +1174,12 @@
   "minecraft:recipes/building_blocks/stone_slab": {
     "criteria": {
       "has_stone": "2026-04-01 20:41:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-04-06 20:32:30 +0000"
     },
     "done": true
   },
@@ -1340,6 +1393,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/brewing/brewing_stand": {
+    "criteria": {
+      "has_blaze_rod": "2026-04-07 15:42:26 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/noteblock": {
     "criteria": {
       "has_redstone": "2026-03-31 17:06:10 +0000"
@@ -1370,6 +1429,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/acacia_planks": {
+    "criteria": {
+      "has_log2": "2026-04-06 20:32:02 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/compass": {
     "criteria": {
       "has_redstone": "2026-03-31 17:06:10 +0000"
@@ -1385,6 +1450,12 @@
   "minecraft:recipes/tools/golden_pickaxe": {
     "criteria": {
       "has_gold_ingot": "2026-03-31 17:04:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:nether/obtain_blaze_rod": {
+    "criteria": {
+      "blaze_rod": "2026-04-07 15:42:26 +0000"
     },
     "done": true
   },
@@ -1695,6 +1766,12 @@
   "minecraft:recipes/building_blocks/red_wool": {
     "criteria": {
       "has_white_wool": "2026-03-31 16:41:31 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_stairs": {
+    "criteria": {
+      "has_planks": "2026-04-06 20:32:30 +0000"
     },
     "done": true
   },

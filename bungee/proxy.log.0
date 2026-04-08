@@ -3384,3 +3384,1815 @@ Reason: Banned by an operator.
 17:44:44 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
 17:45:06 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
 17:45:06 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+20:04:13 [INFO] Using mbed TLS based native cipher.
+20:04:13 [INFO] Using zlib based native compressor.
+20:04:13 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+20:04:14 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+20:04:14 [INFO] Epoll is working, utilising it!
+20:04:14 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+20:04:14 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+20:04:14 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+20:04:14 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+20:04:14 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+20:04:14 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+20:04:14 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:14 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:14 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:14 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:14 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:14 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:14 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+20:04:14 [WARNING] :>  
+20:04:14 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+20:04:14 [WARNING] :>  
+20:04:14 [WARNING] :>  This plugin wasn't tested to be 'working'
+20:04:14 [WARNING] :>  with ANY version of BungeeCord (and forks)
+20:04:14 [WARNING] :>  apart from the versions listed below:
+20:04:14 [WARNING] :>  
+20:04:14 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+20:04:14 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+20:04:14 [WARNING] :>  
+20:04:14 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+20:04:14 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+20:04:14 [WARNING] :>  
+20:04:14 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+20:04:14 [WARNING] :>  
+20:04:14 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+20:04:14 [WARNING] :>  
+20:04:14 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+20:04:14 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+20:04:15 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+20:04:15 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+20:04:15 [WARNING] Forced host server pvp is not defined
+20:04:15 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+20:04:15 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:15 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:15 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:15 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:15 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:15 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:04:15 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+20:04:15 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+20:04:16 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+20:04:16 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+20:04:16 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+20:04:16 [INFO] [EaglercraftXBungee] Loaded certificate: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+20:04:16 [INFO] Listening on /127.0.0.1:25577
+20:05:00 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+20:05:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44340]: Connected via websocket
+20:05:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44340]: Origin header is https://localhost:8081
+20:05:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44340]: Logged in as 'Mcbatgamer'
+20:05:03 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+20:05:03 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+20:05:54 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+20:05:54 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+20:13:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38912]: Connected via websocket
+20:13:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38912]: Origin header is https://localhost:8081
+20:13:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38912]: Logged in as 'Mcbatgamer'
+20:13:12 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+20:13:12 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+20:13:57 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+20:13:57 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+12:49:58 [INFO] Using mbed TLS based native cipher.
+12:49:58 [INFO] Using zlib based native compressor.
+12:49:58 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+12:49:58 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+12:49:58 [INFO] Epoll is working, utilising it!
+12:49:58 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+12:49:58 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+12:49:58 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+12:49:58 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+12:49:58 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+12:49:58 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+12:49:59 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:49:59 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:49:59 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:49:59 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:49:59 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:49:59 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:49:59 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+12:49:59 [WARNING] :>  
+12:49:59 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+12:49:59 [WARNING] :>  
+12:49:59 [WARNING] :>  This plugin wasn't tested to be 'working'
+12:49:59 [WARNING] :>  with ANY version of BungeeCord (and forks)
+12:49:59 [WARNING] :>  apart from the versions listed below:
+12:49:59 [WARNING] :>  
+12:49:59 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+12:49:59 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+12:49:59 [WARNING] :>  
+12:49:59 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+12:49:59 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+12:49:59 [WARNING] :>  
+12:49:59 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+12:49:59 [WARNING] :>  
+12:49:59 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+12:49:59 [WARNING] :>  
+12:49:59 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+12:49:59 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+12:50:02 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+12:50:02 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+12:50:02 [WARNING] Forced host server pvp is not defined
+12:50:02 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+12:50:02 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:50:02 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:50:02 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:50:02 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:50:02 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:50:02 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:50:02 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+12:50:02 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+12:50:02 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+12:50:03 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+12:50:03 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+12:50:03 [INFO] [EaglercraftXBungee] Loaded certificate: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+12:50:03 [INFO] Listening on /127.0.0.1:25577
+12:51:44 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+12:51:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59860]: Connected via websocket
+12:51:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59860]: Origin header is http://localhost:8081
+12:51:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59860]: Logged in as 'De_monke035'
+12:51:45 [INFO] [De_monke035] -> UpstreamBridge has connected
+12:51:45 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+12:54:29 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+12:54:29 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+12:59:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59130]: Connected via websocket
+12:59:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59130]: Origin header is http://localhost:8081
+12:59:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59130]: Logged in as 'Mcbatgamer'
+12:59:41 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+12:59:41 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+13:00:42 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+13:00:42 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+13:08:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37722]: Connected via websocket
+13:08:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37722]: Origin header is http://localhost:8081
+13:08:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37722]: Logged in as 'DeevYeeler2940'
+13:08:45 [INFO] [DeevYeeler2940] -> UpstreamBridge has connected
+13:08:45 [INFO] [DeevYeeler2940] <-> ServerConnector [lobby] has connected
+13:08:56 [INFO] [DeevYeeler2940] -> UpstreamBridge has disconnected
+13:08:56 [INFO] [DeevYeeler2940] <-> DownstreamBridge <-> [lobby] has disconnected
+13:14:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56400]: Connected via websocket
+13:14:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56400]: Origin header is http://localhost:8081
+13:14:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56400]: Logged in as 'Mallow'
+13:14:13 [INFO] [Mallow] -> UpstreamBridge has connected
+13:14:13 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+13:15:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43244]: Connected via websocket
+13:15:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43244]: Origin header is http://localhost:8081
+13:15:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43244]: Logged in as 'domi_momi'
+13:15:57 [INFO] [domi_momi] -> UpstreamBridge has connected
+13:15:57 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+13:16:47 [INFO] [Mallow] -> UpstreamBridge has disconnected
+13:16:47 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+13:17:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34944]: Connected via websocket
+13:17:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34944]: Origin header is http://localhost:8081
+13:17:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34944]: Logged in as '845'
+13:17:27 [INFO] [845] -> UpstreamBridge has connected
+13:17:27 [INFO] [845] <-> ServerConnector [lobby] has connected
+13:17:37 [INFO] [845] -> UpstreamBridge has disconnected
+13:17:37 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+13:20:18 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51150]: Connected via websocket
+13:20:18 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51150]: Origin header is http://localhost:8081
+13:20:18 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51150]: Logged in as '845'
+13:20:18 [INFO] [845] -> UpstreamBridge has connected
+13:20:18 [INFO] [845] <-> ServerConnector [lobby] has connected
+13:21:45 [INFO] [845] -> UpstreamBridge has disconnected
+13:21:45 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+13:23:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60878]: Connected via websocket
+13:23:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60878]: Origin header is http://localhost:8081
+13:23:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60878]: Logged in as '845'
+13:23:00 [INFO] [845] -> UpstreamBridge has connected
+13:23:00 [INFO] [845] <-> ServerConnector [lobby] has connected
+13:29:27 [INFO] [845] -> UpstreamBridge has disconnected
+13:29:27 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+13:29:57 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+13:29:57 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+13:31:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33736]: Connected via websocket
+13:31:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33736]: Origin header is http://localhost:8081
+13:31:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33736]: Logged in as '845'
+13:31:08 [INFO] [845] -> UpstreamBridge has connected
+13:31:08 [INFO] [845] <-> ServerConnector [lobby] has connected
+13:31:36 [INFO] [845] -> UpstreamBridge has disconnected
+13:31:36 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+13:33:36 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53896]: Connected via websocket
+13:33:36 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53896]: Origin header is http://localhost:8081
+13:33:36 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53896]: Logged in as '845'
+13:33:36 [INFO] [845] -> UpstreamBridge has connected
+13:33:36 [INFO] [845] <-> ServerConnector [lobby] has connected
+13:36:52 [INFO] [845] -> UpstreamBridge has disconnected
+13:36:52 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+13:37:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59326]: Connected via websocket
+13:37:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59326]: Origin header is http://localhost:8081
+13:37:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59326]: Logged in as 'De_monke035'
+13:37:43 [INFO] [De_monke035] -> UpstreamBridge has connected
+13:37:43 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+13:38:46 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+13:38:46 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+13:39:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43050]: Connected via websocket
+13:39:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43050]: Origin header is http://localhost:8081
+13:39:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43050]: Logged in as 'domi_momi'
+13:39:12 [INFO] [domi_momi] -> UpstreamBridge has connected
+13:39:12 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+13:39:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38406]: Connected via websocket
+13:39:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38406]: Origin header is http://localhost:8081
+13:39:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38406]: Logged in as '845'
+13:39:48 [INFO] [845] -> UpstreamBridge has connected
+13:39:48 [INFO] [845] <-> ServerConnector [lobby] has connected
+13:42:31 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+13:42:31 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+13:43:34 [INFO] [845] -> UpstreamBridge has disconnected
+13:43:34 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+13:47:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43152]: Connected via websocket
+13:47:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43152]: Origin header is http://localhost:8081
+13:47:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43152]: Logged in as '845'
+13:47:15 [INFO] [845] -> UpstreamBridge has connected
+13:47:15 [INFO] [845] <-> ServerConnector [lobby] has connected
+13:59:53 [INFO] [845] -> UpstreamBridge has disconnected
+13:59:53 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+14:00:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58366]: Connected via websocket
+14:00:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58366]: Origin header is http://localhost:8081
+14:00:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58366]: Logged in as 'Watcher'
+14:00:29 [INFO] [Watcher] -> UpstreamBridge has connected
+14:00:29 [INFO] [Watcher] <-> ServerConnector [lobby] has connected
+14:03:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49916]: Connected via websocket
+14:03:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49916]: Origin header is http://localhost:8081
+14:03:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49916]: Logged in as 'domi_momi'
+14:03:57 [INFO] [domi_momi] -> UpstreamBridge has connected
+14:03:57 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+14:04:51 [INFO] [Watcher] -> UpstreamBridge has disconnected
+14:04:51 [INFO] [Watcher] <-> DownstreamBridge <-> [lobby] has disconnected
+14:05:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48514]: Connected via websocket
+14:05:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48514]: Origin header is http://localhost:8081
+14:05:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48514]: Logged in as '845'
+14:05:49 [INFO] [845] -> UpstreamBridge has connected
+14:05:49 [INFO] [845] <-> ServerConnector [lobby] has connected
+14:08:29 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+14:08:29 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+14:09:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48280]: Connected via websocket
+14:09:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48280]: Origin header is http://localhost:8081
+14:09:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48280]: Logged in as 'De_monke035'
+14:09:33 [INFO] [De_monke035] -> UpstreamBridge has connected
+14:09:33 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+14:22:17 [INFO] [845] -> UpstreamBridge has disconnected
+14:22:17 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+14:25:07 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+14:25:07 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+14:50:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51778]: Connected via websocket
+14:50:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51778]: Origin header is http://localhost:8081
+14:50:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51778]: Logged in as '845'
+14:50:44 [INFO] [845] -> UpstreamBridge has connected
+14:50:44 [INFO] [845] <-> ServerConnector [lobby] has connected
+14:54:47 [INFO] [845] -> UpstreamBridge has disconnected
+14:54:47 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+15:22:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45894]: Connected via websocket
+15:22:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45894]: Origin header is http://localhost:8081
+15:22:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45894]: Logged in as 'De_monke035'
+15:22:52 [INFO] [De_monke035] -> UpstreamBridge has connected
+15:22:52 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+15:24:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36542]: Connected via websocket
+15:24:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36542]: Origin header is http://localhost:8081
+15:24:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36542]: Logged in as 'Angel'
+15:24:28 [INFO] [Angel] -> UpstreamBridge has connected
+15:24:28 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+15:25:22 [INFO] [Angel] -> UpstreamBridge has disconnected
+15:25:22 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+15:25:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53720]: Connected via websocket
+15:25:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53720]: Origin header is http://localhost:8081
+15:25:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53720]: Logged in as 'Angel'
+15:25:50 [INFO] [Angel] -> UpstreamBridge has connected
+15:25:50 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+15:30:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55626]: Connected via websocket
+15:30:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55626]: Origin header is http://localhost:8081
+15:30:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55626]: Logged in as 'domi_momi'
+15:30:20 [INFO] [domi_momi] -> UpstreamBridge has connected
+15:30:20 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+15:46:42 [INFO] [Angel] -> UpstreamBridge has disconnected
+15:46:42 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+15:54:06 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+15:54:06 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+15:54:52 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+15:54:52 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+15:57:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34040]: Connected via websocket
+15:57:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34040]: Origin header is http://localhost:8081
+15:57:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34040]: Logged in as 'De_monke035'
+15:57:43 [INFO] [De_monke035] -> UpstreamBridge has connected
+15:57:43 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+15:57:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44626]: Connected via websocket
+15:57:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44626]: Origin header is http://localhost:8081
+15:57:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44626]: Logged in as 'Mallow'
+15:57:51 [INFO] [Mallow] -> UpstreamBridge has connected
+15:57:51 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+15:57:55 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55018]: Connected via websocket
+15:57:55 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55018]: Origin header is http://localhost:8081
+15:57:55 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55018]: Logged in as 'Mcbatgamer'
+15:57:55 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+15:57:55 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+15:58:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54478]: Connected via websocket
+15:58:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54478]: Origin header is http://localhost:8081
+15:58:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54478]: Logged in as '845'
+15:58:40 [INFO] [845] -> UpstreamBridge has connected
+15:58:40 [INFO] [845] <-> ServerConnector [lobby] has connected
+15:59:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58472]: Connected via websocket
+15:59:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58472]: Origin header is http://localhost:8081
+15:59:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58472]: Logged in as 'Wawusnipe'
+15:59:01 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+15:59:01 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+15:59:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44748]: Connected via websocket
+15:59:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44748]: Origin header is http://localhost:8081
+15:59:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44748]: Logged in as 'domi_momi'
+15:59:24 [INFO] [domi_momi] -> UpstreamBridge has connected
+15:59:24 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+15:59:27 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+15:59:27 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+16:00:28 [INFO] [845] -> UpstreamBridge has disconnected
+16:00:28 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+16:00:29 [INFO] [Mallow] -> UpstreamBridge has disconnected
+16:00:29 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+16:00:35 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+16:00:35 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+16:02:48 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+16:02:48 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+16:06:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40914]: Connected via websocket
+16:06:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40914]: Origin header is http://localhost:8081
+16:06:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40914]: Logged in as 'domi_momi'
+16:06:13 [INFO] [domi_momi] -> UpstreamBridge has connected
+16:06:13 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+16:06:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37378]: Connected via websocket
+16:06:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37378]: Origin header is http://localhost:8081
+16:06:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37378]: Logged in as 'Wawusnipe'
+16:06:35 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+16:06:35 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+16:08:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47960]: Connected via websocket
+16:08:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47960]: Origin header is http://localhost:8081
+16:08:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47960]: Logged in as 'De_monke035'
+16:08:02 [INFO] [De_monke035] -> UpstreamBridge has connected
+16:08:02 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+16:13:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42044]: Connected via websocket
+16:13:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42044]: Origin header is http://localhost:8081
+16:13:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42044]: Logged in as 'Angel'
+16:13:33 [INFO] [Angel] -> UpstreamBridge has connected
+16:13:33 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+16:14:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51804]: Connected via websocket
+16:14:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51804]: Origin header is http://localhost:8081
+16:14:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51804]: Logged in as '845'
+16:14:12 [INFO] [845] -> UpstreamBridge has connected
+16:14:12 [INFO] [845] <-> ServerConnector [lobby] has connected
+16:16:45 [INFO] [845] -> UpstreamBridge has disconnected
+16:16:45 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+16:16:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43356]: Connected via websocket
+16:16:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43356]: Origin header is http://localhost:8081
+16:16:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43356]: Logged in as '845'
+16:16:49 [INFO] [845] -> UpstreamBridge has connected
+16:16:49 [INFO] [845] <-> ServerConnector [lobby] has connected
+16:16:52 [INFO] [845] -> UpstreamBridge has disconnected
+16:16:52 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+16:17:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46694]: Connected via websocket
+16:17:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46694]: Origin header is http://localhost:8081
+16:17:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46694]: Logged in as '845'
+16:17:38 [INFO] [845] -> UpstreamBridge has connected
+16:17:38 [INFO] [845] <-> ServerConnector [lobby] has connected
+16:18:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41310]: Connected via websocket
+16:18:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41310]: Origin header is http://localhost:8081
+16:18:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41310]: Logged in as 'Mallow'
+16:18:06 [INFO] [Mallow] -> UpstreamBridge has connected
+16:18:06 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+16:18:52 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+16:18:52 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+16:18:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33762]: Connected via websocket
+16:18:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33762]: Origin header is http://localhost:8081
+16:18:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33762]: Logged in as 'Mcbatgamer'
+16:18:53 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+16:18:53 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+16:21:38 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+16:21:38 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+16:21:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39958]: Connected via websocket
+16:21:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39958]: Origin header is http://localhost:8081
+16:21:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39958]: Logged in as 'Mcbatgamer'
+16:21:40 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+16:21:40 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+16:25:45 [INFO] [Mallow] -> UpstreamBridge has disconnected
+16:25:45 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+16:25:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51554]: Connected via websocket
+16:25:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51554]: Origin header is http://localhost:8081
+16:25:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51554]: Logged in as 'Mallow'
+16:25:49 [INFO] [Mallow] -> UpstreamBridge has connected
+16:25:49 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+16:29:15 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+16:29:15 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+16:29:21 [INFO] [Mallow] -> UpstreamBridge has disconnected
+16:29:21 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+16:29:23 [INFO] [845] -> UpstreamBridge has disconnected
+16:29:23 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+16:29:24 [INFO] [Angel] -> UpstreamBridge has disconnected
+16:29:24 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+16:31:11 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+16:31:11 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+16:31:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37976]: Connected via websocket
+16:31:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37976]: Origin header is http://localhost:8081
+16:31:18 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37976]: Logged in as 'Mcbatgamer'
+16:31:18 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+16:31:18 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+16:32:30 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49450]: Connected via websocket
+16:32:30 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49450]: Origin header is http://localhost:8081
+16:32:30 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49450]: Logged in as 'domi_momi'
+16:32:30 [INFO] [domi_momi] -> UpstreamBridge has connected
+16:32:30 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+16:33:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35140]: Connected via websocket
+16:33:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35140]: Origin header is http://localhost:8081
+16:33:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35140]: Logged in as '845'
+16:33:01 [INFO] [845] -> UpstreamBridge has connected
+16:33:01 [INFO] [845] <-> ServerConnector [lobby] has connected
+16:35:49 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+16:35:49 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+16:37:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54676]: Connected via websocket
+16:37:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54676]: Origin header is http://localhost:8081
+16:37:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54676]: Logged in as 'Wawusnipe'
+16:37:23 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+16:37:23 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+16:37:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47084]: Connected via websocket
+16:37:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47084]: Origin header is http://localhost:8081
+16:37:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47084]: Logged in as 'Mallow'
+16:37:35 [INFO] [Mallow] -> UpstreamBridge has connected
+16:37:35 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+16:37:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39278]: Connected via websocket
+16:37:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39278]: Origin header is http://localhost:8081
+16:37:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39278]: Logged in as 'Angel'
+16:37:45 [INFO] [Angel] -> UpstreamBridge has connected
+16:37:45 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+16:38:25 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+16:38:25 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+16:40:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60642]: Connected via websocket
+16:40:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60642]: Origin header is http://localhost:8081
+16:40:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60642]: Logged in as 'Wawusnipe'
+16:40:50 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+16:40:50 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+16:49:57 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+16:49:57 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+16:50:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58726]: Connected via websocket
+16:50:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58726]: Origin header is http://localhost:8081
+16:50:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58726]: Logged in as 'chinese_new_year'
+16:50:13 [INFO] [chinese_new_year] -> UpstreamBridge has connected
+16:50:13 [INFO] [chinese_new_year] <-> ServerConnector [lobby] has connected
+16:51:26 [INFO] [Angel] -> UpstreamBridge has disconnected
+16:51:26 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+17:06:58 [INFO] [845] disconnected with: §fFlying is not enabled on this server
+17:06:58 [INFO] [845] -> UpstreamBridge has disconnected
+17:06:58 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+17:07:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34922]: Connected via websocket
+17:07:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34922]: Origin header is http://localhost:8081
+17:07:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34922]: Logged in as '845'
+17:07:01 [INFO] [845] -> UpstreamBridge has connected
+17:07:01 [INFO] [845] <-> ServerConnector [lobby] has connected
+17:09:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58790]: Connected via websocket
+17:09:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58790]: Origin header is http://localhost:8081
+17:09:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58790]: Logged in as 'Watcher'
+17:09:44 [INFO] [Watcher] -> UpstreamBridge has connected
+17:09:44 [INFO] [Watcher] <-> ServerConnector [lobby] has connected
+17:10:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38990]: Connected via websocket
+17:10:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38990]: Origin header is http://localhost:8081
+17:10:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38990]: Logged in as 'Wawusnipe'
+17:10:38 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+17:10:38 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+17:14:19 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+17:14:19 [INFO] [845] -> UpstreamBridge has disconnected
+17:14:19 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+17:14:19 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+17:14:19 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+17:14:19 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+17:14:30 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+17:14:30 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+17:14:32 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39468]: Connected via websocket
+17:14:32 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39468]: Origin header is http://localhost:8081
+17:14:32 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39468]: Logged in as 'De_monke035'
+17:14:32 [INFO] [De_monke035] -> UpstreamBridge has connected
+17:14:32 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+17:14:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35184]: Connected via websocket
+17:14:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35184]: Origin header is http://localhost:8081
+17:14:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35184]: Logged in as '845'
+17:14:42 [INFO] [845] -> UpstreamBridge has connected
+17:14:42 [INFO] [845] <-> ServerConnector [lobby] has connected
+17:14:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57736]: Connected via websocket
+17:14:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57736]: Origin header is http://localhost:8081
+17:14:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57736]: Logged in as 'Wawusnipe'
+17:14:54 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+17:14:54 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+17:14:55 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48450]: Connected via websocket
+17:14:55 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48450]: Origin header is http://localhost:8081
+17:14:55 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48450]: Logged in as 'Mcbatgamer'
+17:14:55 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+17:14:55 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+17:14:55 [INFO] [Mcbatgamer] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+17:14:55 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+17:14:55 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has disconnected
+17:15:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48452]: Connected via websocket
+17:15:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48452]: Origin header is http://localhost:8081
+17:15:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48452]: Logged in as 'Mcbatgamer'
+17:15:02 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+17:15:02 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+17:15:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38432]: Connected via websocket
+17:15:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38432]: Origin header is http://localhost:8081
+17:15:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38432]: Logged in as 'Angel'
+17:15:38 [INFO] [Angel] -> UpstreamBridge has connected
+17:15:38 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+17:17:03 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+17:17:03 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+17:17:07 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41620]: Connected via websocket
+17:17:07 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41620]: Origin header is http://localhost:8081
+17:17:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41620]: Logged in as 'domi_momi'
+17:17:08 [INFO] [domi_momi] -> UpstreamBridge has connected
+17:17:08 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+17:17:09 [INFO] [Angel] -> UpstreamBridge has disconnected
+17:17:09 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+17:19:25 [INFO] [Watcher] -> UpstreamBridge has disconnected
+17:19:25 [INFO] [Watcher] <-> DownstreamBridge <-> [lobby] has disconnected
+17:19:42 [INFO] [Mallow] -> UpstreamBridge has disconnected
+17:19:42 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+17:19:50 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+17:19:50 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+17:20:11 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+17:20:11 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+17:22:25 [INFO] [chinese_new_year] disconnected with: §f§cProxy lost connection to server.
+17:22:25 [INFO] [chinese_new_year] <-> DownstreamBridge <-> [lobby] has disconnected
+17:22:25 [INFO] [chinese_new_year] -> UpstreamBridge has disconnected
+17:23:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51824]: Connected via websocket
+17:23:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51824]: Origin header is http://localhost:8081
+17:23:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51824]: Logged in as 'Angel'
+17:23:41 [INFO] [Angel] -> UpstreamBridge has connected
+17:23:41 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+17:23:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34120]: Connected via websocket
+17:23:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34120]: Origin header is http://localhost:8081
+17:23:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34120]: Logged in as 'chinese_new_year'
+17:23:52 [INFO] [chinese_new_year] -> UpstreamBridge has connected
+17:23:52 [INFO] [chinese_new_year] <-> ServerConnector [lobby] has connected
+17:23:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34128]: Connected via websocket
+17:23:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34128]: Origin header is http://localhost:8081
+17:23:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34128]: Logged in as 'Mallow'
+17:23:52 [INFO] [Mallow] -> UpstreamBridge has connected
+17:23:52 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+17:23:52 [INFO] [Mallow] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+17:23:52 [INFO] [Mallow] -> UpstreamBridge has disconnected
+17:23:52 [INFO] [Mallow] <-> ServerConnector [lobby] has disconnected
+17:23:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50746]: Connected via websocket
+17:23:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50746]: Origin header is http://localhost:8081
+17:23:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50746]: Logged in as 'Mallow'
+17:23:56 [INFO] [Mallow] -> UpstreamBridge has connected
+17:23:56 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+17:24:25 [INFO] [Angel] -> UpstreamBridge has disconnected
+17:24:25 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+17:24:53 [INFO] [845] -> UpstreamBridge has disconnected
+17:24:53 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+17:26:18 [INFO] [chinese_new_year] -> UpstreamBridge has disconnected
+17:26:18 [INFO] [chinese_new_year] <-> DownstreamBridge <-> [lobby] has disconnected
+17:30:05 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+17:30:05 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+17:31:35 [INFO] [Mallow] -> UpstreamBridge has disconnected
+17:31:35 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+17:41:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58732]: Connected via websocket
+17:41:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58732]: Origin header is http://localhost:8081
+17:41:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58732]: Logged in as 'De_monke035'
+17:41:51 [INFO] [De_monke035] -> UpstreamBridge has connected
+17:41:51 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+17:51:19 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+17:51:19 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+18:12:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56964]: Connected via websocket
+18:12:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56964]: Origin header is http://localhost:8081
+18:12:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56964]: Logged in as 'De_monke035'
+18:12:58 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:12:58 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:13:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59260]: Connected via websocket
+18:13:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59260]: Origin header is http://localhost:8081
+18:13:49 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59260]: Logged in as '845'
+18:13:49 [INFO] [845] -> UpstreamBridge has connected
+18:13:49 [INFO] [845] <-> ServerConnector [lobby] has connected
+18:16:06 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:16:06 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+18:16:43 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:16:43 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:16:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36926]: Connected via websocket
+18:16:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36926]: Origin header is http://localhost:8081
+18:16:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36926]: Logged in as 'Mcbatgamer'
+18:16:44 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:16:44 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:17:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43486]: Connected via websocket
+18:17:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43486]: Origin header is http://localhost:8081
+18:17:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43486]: Logged in as 'kill_all_niggers'
+18:17:24 [INFO] [kill_all_niggers] -> UpstreamBridge has connected
+18:17:24 [INFO] [kill_all_niggers] <-> ServerConnector [lobby] has connected
+18:21:25 [INFO] [kill_all_niggers] -> UpstreamBridge has disconnected
+18:21:25 [INFO] [kill_all_niggers] <-> DownstreamBridge <-> [lobby] has disconnected
+18:21:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42790]: Connected via websocket
+18:21:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42790]: Origin header is http://localhost:8081
+18:21:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42790]: Logged in as 'kill_all_niggers'
+18:21:45 [INFO] [kill_all_niggers] -> UpstreamBridge has connected
+18:21:45 [INFO] [kill_all_niggers] <-> ServerConnector [lobby] has connected
+18:23:11 [INFO] [kill_all_niggers] disconnected with: §fYou are banned from this server.
+18:23:11 [INFO] [kill_all_niggers] -> UpstreamBridge has disconnected
+18:23:11 [INFO] [kill_all_niggers] <-> DownstreamBridge <-> [lobby] has disconnected
+18:23:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39268]: Connected via websocket
+18:23:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39268]: Origin header is http://localhost:8081
+18:23:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39268]: Logged in as 'ash_girlfriend'
+18:23:42 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+18:23:42 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+18:24:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58422]: Connected via websocket
+18:24:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58422]: Origin header is http://localhost:8081
+18:24:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58422]: Logged in as 'Wawusnipe'
+18:24:12 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+18:24:12 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+18:24:43 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+18:24:43 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+18:24:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48556]: Connected via websocket
+18:24:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48556]: Origin header is http://localhost:8081
+18:24:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48556]: Logged in as 'Wawusnipe'
+18:24:56 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+18:24:56 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+18:25:16 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+18:25:16 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+18:26:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41058]: Connected via websocket
+18:26:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41058]: Origin header is http://localhost:8081
+18:26:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41058]: Logged in as 'De_monke035'
+18:26:38 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:26:38 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:27:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33032]: Connected via websocket
+18:27:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33032]: Origin header is http://localhost:8081
+18:34:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51612]: Connected via websocket
+18:34:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51612]: Origin header is http://localhost:8081
+18:34:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51612]: Logged in as 'Angel'
+18:34:33 [INFO] [Angel] -> UpstreamBridge has connected
+18:34:33 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+18:35:44 [INFO] [ash_girlfriend] disconnected with: §f§cProxy lost connection to server.
+18:35:44 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+18:35:44 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+18:36:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33614]: Connected via websocket
+18:36:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33614]: Origin header is http://localhost:8081
+18:36:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33614]: Logged in as 'ash_girlfriend'
+18:36:33 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+18:36:33 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+18:39:56 [INFO] [ash_girlfriend] disconnected with: §f§cProxy lost connection to server.
+18:39:56 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+18:39:56 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+18:40:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44952]: Connected via websocket
+18:40:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44952]: Origin header is http://localhost:8081
+18:40:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44952]: Logged in as 'ash_girlfriend'
+18:40:35 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+18:40:35 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+18:43:37 [INFO] [845] -> UpstreamBridge has disconnected
+18:43:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45970]: Connected via websocket
+18:43:37 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+18:43:41 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:43:41 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:43:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45970]: Origin header is http://localhost:8081
+18:43:42 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:43:42 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+18:43:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45970]: Logged in as '845'
+18:43:51 [INFO] [845] -> UpstreamBridge has connected
+18:43:51 [INFO] [845] <-> ServerConnector [lobby] has connected
+18:43:59 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37734]: Connected via websocket
+18:43:59 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37734]: Origin header is http://localhost:8081
+18:43:59 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37734]: Logged in as 'Mcbatgamer'
+18:43:59 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:43:59 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:45:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36116]: Connected via websocket
+18:45:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36116]: Origin header is http://localhost:8081
+18:45:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36116]: Logged in as 'De_monke035'
+18:45:02 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:45:02 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:47:10 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+18:47:10 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+18:47:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51036]: Connected via websocket
+18:47:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51036]: Origin header is http://localhost:8081
+18:47:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51036]: Logged in as 'ash_girlfriend'
+18:47:12 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+18:47:12 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+18:47:18 [INFO] [Angel] -> UpstreamBridge has disconnected
+18:47:22 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46548]: Connected via websocket
+18:47:22 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46548]: Origin header is http://localhost:8081
+18:47:22 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+18:47:22 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:47:22 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:47:22 [INFO] [845] -> UpstreamBridge has disconnected
+18:47:22 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:47:22 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+18:47:22 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+18:47:22 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46554]: Connected via websocket
+18:47:22 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46554]: Origin header is http://localhost:8081
+18:47:22 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46554]: Logged in as '845'
+18:47:22 [INFO] [845] -> UpstreamBridge has connected
+18:47:22 [INFO] [845] <-> ServerConnector [lobby] has connected
+18:47:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35414]: Connected via websocket
+18:47:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35414]: Origin header is http://localhost:8081
+18:47:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35414]: Logged in as 'De_monke035'
+18:47:24 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:47:24 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:47:24 [INFO] [De_monke035] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+18:47:24 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:47:24 [INFO] [De_monke035] <-> ServerConnector [lobby] has disconnected
+18:47:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35422]: Connected via websocket
+18:47:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35422]: Origin header is http://localhost:8081
+18:47:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35422]: Logged in as 'De_monke035'
+18:47:27 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:47:27 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:47:27 [INFO] [De_monke035] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+18:47:27 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:47:27 [INFO] [De_monke035] <-> ServerConnector [lobby] has disconnected
+18:47:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35430]: Connected via websocket
+18:47:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35430]: Origin header is http://localhost:8081
+18:47:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35430]: Logged in as 'Angel'
+18:47:31 [INFO] [Angel] -> UpstreamBridge has connected
+18:47:31 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+18:47:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35446]: Connected via websocket
+18:47:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35446]: Origin header is http://localhost:8081
+18:47:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35446]: Logged in as 'Mcbatgamer'
+18:47:33 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:47:33 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:47:33 [INFO] [Mcbatgamer] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+18:47:33 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:47:33 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has disconnected
+18:47:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36796]: Connected via websocket
+18:47:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36796]: Origin header is http://localhost:8081
+18:47:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36796]: Logged in as 'Mcbatgamer'
+18:47:35 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:47:35 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:47:35 [INFO] [Mcbatgamer] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+18:47:35 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:47:35 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has disconnected
+18:47:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36810]: Connected via websocket
+18:47:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36810]: Origin header is http://localhost:8081
+18:47:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36810]: Logged in as 'Mcbatgamer'
+18:47:40 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:47:40 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:48:25 [INFO] [Angel] -> UpstreamBridge has disconnected
+18:48:25 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+18:48:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46402]: Connected via websocket
+18:48:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46402]: Origin header is http://localhost:8081
+18:48:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46402]: Logged in as 'De_monke035'
+18:48:35 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:48:35 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:48:37 [INFO] [845] -> UpstreamBridge has disconnected
+18:48:37 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+18:49:16 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:49:16 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+18:53:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48722]: Connected via websocket
+18:53:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48722]: Origin header is http://localhost:8081
+18:53:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48722]: Logged in as 'Wawusnipe'
+18:53:00 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+18:53:00 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+18:53:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59104]: Connected via websocket
+18:53:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59104]: Origin header is http://localhost:8081
+18:53:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59104]: Logged in as 'De_monke035'
+18:53:15 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:53:15 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:55:30 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:55:30 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+18:55:36 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:55:36 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:56:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58998]: Connected via websocket
+18:56:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58998]: Origin header is http://localhost:8081
+18:56:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58998]: Logged in as 'Mcbatgamer'
+18:56:20 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:56:20 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:59:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46458]: Connected via websocket
+18:59:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46458]: Origin header is http://localhost:8081
+18:59:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46458]: Logged in as 'De_monke035'
+18:59:46 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:59:46 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:59:58 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+18:59:58 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+19:00:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38484]: Connected via websocket
+19:00:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38484]: Origin header is http://localhost:8081
+19:00:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38484]: Logged in as 'Wawusnipe'
+19:00:02 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+19:00:02 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+19:01:16 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+19:01:16 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+19:02:18 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35180]: Connected via websocket
+19:02:18 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35180]: Origin header is http://localhost:8081
+19:02:18 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35180]: Logged in as 'De_monke035'
+19:02:18 [INFO] [De_monke035] -> UpstreamBridge has connected
+19:02:18 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+19:03:44 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+19:03:44 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+19:04:08 [INFO] [ash_girlfriend] disconnected with: §f§cProxy lost connection to server.
+19:04:08 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+19:04:08 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:07:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59596]: Connected via websocket
+19:07:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59596]: Origin header is http://localhost:8081
+19:07:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59596]: Logged in as '845'
+19:07:33 [INFO] [845] -> UpstreamBridge has connected
+19:07:33 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:08:01 [INFO] [845] -> UpstreamBridge has disconnected
+19:08:01 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+19:10:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33048]: Connected via websocket
+19:10:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33048]: Origin header is http://localhost:8081
+19:10:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33048]: Logged in as '845'
+19:10:53 [INFO] [845] -> UpstreamBridge has connected
+19:10:53 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:11:54 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+19:11:54 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+19:13:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38650]: Connected via websocket
+19:13:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38650]: Origin header is http://localhost:8081
+19:13:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38650]: Logged in as 'Wawusnipe'
+19:13:38 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+19:13:38 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+19:14:09 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+19:14:09 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+19:17:21 [INFO] [845] -> UpstreamBridge has disconnected
+19:17:21 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+19:23:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55028]: Connected via websocket
+19:23:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55028]: Origin header is http://localhost:8081
+19:23:22 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55028]: Logged in as 'De_monke035'
+19:23:22 [INFO] [De_monke035] -> UpstreamBridge has connected
+19:23:22 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+19:24:12 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+19:24:12 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+19:28:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43110]: Connected via websocket
+19:28:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43110]: Origin header is http://localhost:8081
+19:28:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43110]: Logged in as 'De_monke035'
+19:28:42 [INFO] [De_monke035] -> UpstreamBridge has connected
+19:28:42 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+19:32:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42956]: Connected via websocket
+19:32:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42956]: Origin header is http://localhost:8081
+19:32:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42956]: Logged in as '845'
+19:32:43 [INFO] [845] -> UpstreamBridge has connected
+19:32:43 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:34:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41604]: Connected via websocket
+19:34:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41604]: Origin header is http://localhost:8081
+19:34:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41604]: Logged in as 'Wawusnipe'
+19:34:48 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+19:34:48 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+19:36:42 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+19:36:42 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+19:37:46 [INFO] [845] -> UpstreamBridge has disconnected
+19:37:46 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+19:37:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52896]: Connected via websocket
+19:37:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52896]: Origin header is http://localhost:8081
+19:37:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52896]: Logged in as '845'
+19:37:51 [INFO] [845] -> UpstreamBridge has connected
+19:37:51 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:38:06 [INFO] [845] -> UpstreamBridge has disconnected
+19:38:06 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+19:38:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44562]: Connected via websocket
+19:38:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44562]: Origin header is http://localhost:8081
+19:38:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44562]: Logged in as 'Language_Barrier'
+19:38:56 [INFO] [Language_Barrier] -> UpstreamBridge has connected
+19:38:56 [INFO] [Language_Barrier] <-> ServerConnector [lobby] has connected
+19:39:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44576]: Connected via websocket
+19:39:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44576]: Origin header is http://localhost:8081
+19:39:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44576]: Logged in as 'Wawusnipe'
+19:39:02 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+19:39:02 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+19:39:10 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+19:39:10 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+19:39:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54356]: Connected via websocket
+19:39:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54356]: Origin header is http://localhost:8081
+19:39:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54356]: Logged in as 'ash_girlfriend'
+19:39:23 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:39:23 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:40:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34344]: Connected via websocket
+19:40:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34344]: Origin header is http://localhost:8081
+19:40:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34344]: Logged in as '845'
+19:40:21 [INFO] [845] -> UpstreamBridge has connected
+19:40:21 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:41:11 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:41:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37902]: Connected via websocket
+19:41:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37916]: Connected via websocket
+19:41:11 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+19:41:11 [INFO] [845] -> UpstreamBridge has disconnected
+19:41:11 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+19:41:11 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+19:41:11 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+19:41:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37902]: Origin header is http://localhost:8081
+19:41:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37916]: Origin header is http://localhost:8081
+19:42:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55502]: Connected via websocket
+19:42:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57842]: Connected via websocket
+19:42:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55502]: Origin header is http://localhost:8081
+19:42:51 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57842]: Origin header is http://localhost:8081
+19:43:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37906]: Connected via websocket
+19:43:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37906]: Origin header is http://localhost:8081
+19:43:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37906]: Logged in as 'Mcbatgamer'
+19:43:33 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+19:43:33 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+19:43:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42764]: Connected via websocket
+19:43:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42764]: Origin header is http://localhost:8081
+19:43:35 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42764]: Logged in as 'ash_girlfriend'
+19:43:35 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:43:35 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:43:35 [INFO] [ash_girlfriend] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:35 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:43:35 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has disconnected
+19:43:37 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42786]: Connected via websocket
+19:43:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42786]: Origin header is http://localhost:8081
+19:43:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42786]: Logged in as 'ash_girlfriend'
+19:43:38 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:43:38 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:43:38 [INFO] [ash_girlfriend] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:38 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:43:38 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has disconnected
+19:43:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42802]: Connected via websocket
+19:43:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42802]: Origin header is http://localhost:8081
+19:43:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42802]: Logged in as '845'
+19:43:38 [INFO] [845] -> UpstreamBridge has connected
+19:43:38 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:43:38 [INFO] [845] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:38 [INFO] [845] -> UpstreamBridge has disconnected
+19:43:38 [INFO] [845] <-> ServerConnector [lobby] has disconnected
+19:43:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42804]: Connected via websocket
+19:43:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42804]: Origin header is http://localhost:8081
+19:43:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42804]: Logged in as 'ash_girlfriend'
+19:43:40 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:43:40 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:43:40 [INFO] [ash_girlfriend] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:40 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:43:40 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has disconnected
+19:43:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42820]: Connected via websocket
+19:43:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42820]: Origin header is http://localhost:8081
+19:43:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42820]: Logged in as '845'
+19:43:41 [INFO] [845] -> UpstreamBridge has connected
+19:43:41 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:43:41 [INFO] [845] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:41 [INFO] [845] -> UpstreamBridge has disconnected
+19:43:41 [INFO] [845] <-> ServerConnector [lobby] has disconnected
+19:43:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42824]: Connected via websocket
+19:43:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42824]: Origin header is http://localhost:8081
+19:43:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42824]: Logged in as 'ash_girlfriend'
+19:43:43 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:43:43 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:43:43 [INFO] [ash_girlfriend] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:43 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:43:43 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has disconnected
+19:43:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45026]: Connected via websocket
+19:43:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45026]: Origin header is http://localhost:8081
+19:43:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45026]: Logged in as 'ash_girlfriend'
+19:43:45 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:43:45 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:43:45 [INFO] [ash_girlfriend] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:45 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:43:45 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has disconnected
+19:43:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45042]: Connected via websocket
+19:43:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45042]: Origin header is http://localhost:8081
+19:43:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45042]: Logged in as 'ash_girlfriend'
+19:43:47 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:43:47 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:43:47 [INFO] [ash_girlfriend] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+19:43:47 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:43:47 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has disconnected
+19:44:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53168]: Connected via websocket
+19:44:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53168]: Origin header is http://localhost:8081
+19:44:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53168]: Logged in as '845'
+19:44:06 [INFO] [845] -> UpstreamBridge has connected
+19:44:06 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:45:37 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50880]: Connected via websocket
+19:45:37 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50880]: Origin header is http://localhost:8081
+19:45:37 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50880]: Logged in as 'ash_girlfriend'
+19:45:37 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:45:37 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:50:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47434]: Connected via websocket
+19:50:56 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47434]: Origin header is http://localhost:8081
+19:50:57 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47434]: Logged in as 'Wawusnipe'
+19:50:57 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+19:50:57 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+19:50:57 [INFO] [845] -> UpstreamBridge has disconnected
+19:50:57 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+19:51:05 [INFO] [ash_girlfriend] disconnected with: §f§cProxy lost connection to server.
+19:51:05 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+19:51:05 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+19:51:19 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+19:51:19 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+19:51:19 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+19:51:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51922]: Connected via websocket
+19:51:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51922]: Origin header is http://localhost:8081
+19:51:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51922]: Logged in as 'Mcbatgamer'
+19:51:41 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+19:51:41 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+19:52:02 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+19:52:02 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+19:52:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36404]: Connected via websocket
+19:52:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36404]: Origin header is http://localhost:8081
+19:52:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36404]: Logged in as 'ash_girlfriend'
+19:52:17 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+19:52:17 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+19:54:39 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42926]: Connected via websocket
+19:54:39 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42926]: Origin header is http://localhost:8081
+19:54:39 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42926]: Logged in as '845'
+19:54:39 [INFO] [845] -> UpstreamBridge has connected
+19:54:39 [INFO] [845] <-> ServerConnector [lobby] has connected
+19:56:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36832]: Connected via websocket
+19:56:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36832]: Origin header is http://localhost:8081
+19:56:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36832]: Logged in as 'Wawusnipe'
+19:56:11 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+19:56:11 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+19:56:47 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+19:56:47 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+20:00:11 [INFO] [845] -> UpstreamBridge has disconnected
+20:00:11 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+20:00:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55488]: Connected via websocket
+20:00:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55488]: Origin header is http://localhost:8081
+20:00:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55488]: Logged in as '845'
+20:00:23 [INFO] [845] -> UpstreamBridge has connected
+20:00:23 [INFO] [845] <-> ServerConnector [lobby] has connected
+20:02:19 [INFO] [ash_girlfriend] disconnected with: §f§cProxy lost connection to server.
+20:02:19 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+20:02:19 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+20:07:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33364]: Connected via websocket
+20:07:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33364]: Origin header is http://localhost:8081
+20:07:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33364]: Logged in as 'domi_momi'
+20:07:15 [INFO] [domi_momi] -> UpstreamBridge has connected
+20:07:15 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+20:11:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36580]: Connected via websocket
+20:11:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36580]: Origin header is http://localhost:8081
+20:11:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36580]: Logged in as 'Wawusnipe'
+20:11:03 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+20:11:03 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+20:11:31 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+20:11:31 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+20:17:04 [INFO] [845] -> UpstreamBridge has disconnected
+20:17:04 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+20:18:32 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+20:18:32 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+20:19:54 [INFO] [Language_Barrier] -> UpstreamBridge has disconnected
+20:19:54 [INFO] [Language_Barrier] <-> DownstreamBridge <-> [lobby] has disconnected
+20:21:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52126]: Connected via websocket
+20:21:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52126]: Origin header is http://localhost:8081
+20:21:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52126]: Logged in as 'Language_Barrier'
+20:21:40 [INFO] [Language_Barrier] -> UpstreamBridge has connected
+20:21:40 [INFO] [Language_Barrier] <-> ServerConnector [lobby] has connected
+20:21:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52132]: Connected via websocket
+20:21:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52132]: Origin header is http://localhost:8081
+20:21:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52132]: Logged in as 'domi_momi'
+20:21:42 [INFO] [domi_momi] -> UpstreamBridge has connected
+20:21:42 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+20:21:42 [INFO] [domi_momi] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+20:21:42 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+20:21:42 [INFO] [domi_momi] <-> ServerConnector [lobby] has disconnected
+20:21:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55986]: Connected via websocket
+20:21:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55986]: Origin header is http://localhost:8081
+20:21:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55986]: Logged in as 'domi_momi'
+20:21:47 [INFO] [domi_momi] -> UpstreamBridge has connected
+20:21:47 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+20:23:04 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+20:23:04 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+20:23:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43314]: Connected via websocket
+20:23:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43314]: Origin header is http://localhost:8081
+20:23:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43314]: Logged in as 'ash_girlfriend'
+20:23:12 [INFO] [ash_girlfriend] -> UpstreamBridge has connected
+20:23:12 [INFO] [ash_girlfriend] <-> ServerConnector [lobby] has connected
+20:23:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55342]: Connected via websocket
+20:23:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55342]: Origin header is http://localhost:8081
+20:23:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55342]: Logged in as 'domi_momi'
+20:23:16 [INFO] [domi_momi] -> UpstreamBridge has connected
+20:23:16 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+20:24:30 [INFO] [Language_Barrier] -> UpstreamBridge has disconnected
+20:24:30 [INFO] [Language_Barrier] <-> DownstreamBridge <-> [lobby] has disconnected
+20:24:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51410]: Connected via websocket
+20:24:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51410]: Origin header is http://localhost:8081
+20:24:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51410]: Logged in as 'Wawusnipe'
+20:24:33 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+20:24:33 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+20:25:10 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54980]: Connected via websocket
+20:25:10 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54980]: Origin header is http://localhost:8081
+20:25:10 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54980]: Logged in as 'Mallow'
+20:25:10 [INFO] [Mallow] -> UpstreamBridge has connected
+20:25:10 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+20:30:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60294]: Connected via websocket
+20:30:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60294]: Origin header is http://localhost:8081
+20:30:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60294]: Logged in as '845'
+20:30:11 [INFO] [845] -> UpstreamBridge has connected
+20:30:11 [INFO] [845] <-> ServerConnector [lobby] has connected
+20:35:19 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+20:35:19 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+20:35:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55018]: Connected via websocket
+20:35:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55018]: Origin header is http://localhost:8081
+20:35:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55018]: Logged in as 'Mcbatgamer'
+20:35:21 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+20:35:21 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+20:38:34 [INFO] [Mallow] -> UpstreamBridge has disconnected
+20:38:34 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+20:39:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47232]: Connected via websocket
+20:39:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47232]: Origin header is http://localhost:8081
+20:39:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47232]: Logged in as 'Mallow'
+20:39:20 [INFO] [Mallow] -> UpstreamBridge has connected
+20:39:20 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+20:54:19 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+20:54:19 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+20:54:21 [INFO] [ash_girlfriend] -> UpstreamBridge has disconnected
+20:54:21 [INFO] [ash_girlfriend] <-> DownstreamBridge <-> [lobby] has disconnected
+20:54:25 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+20:54:25 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+20:54:26 [INFO] [845] -> UpstreamBridge has disconnected
+20:54:26 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+20:54:37 [INFO] [Mallow] -> UpstreamBridge has disconnected
+20:54:37 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+20:55:15 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+20:55:15 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+20:55:35 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+20:55:35 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+12:44:35 [INFO] Using mbed TLS based native cipher.
+12:44:35 [INFO] Using zlib based native compressor.
+12:44:35 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+12:44:35 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+12:44:35 [INFO] Epoll is working, utilising it!
+12:44:35 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+12:44:35 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+12:44:35 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+12:44:35 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+12:44:35 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+12:44:35 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+12:44:35 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:35 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:35 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:35 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:35 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:35 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:35 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+12:44:35 [WARNING] :>  
+12:44:35 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+12:44:35 [WARNING] :>  
+12:44:35 [WARNING] :>  This plugin wasn't tested to be 'working'
+12:44:35 [WARNING] :>  with ANY version of BungeeCord (and forks)
+12:44:35 [WARNING] :>  apart from the versions listed below:
+12:44:35 [WARNING] :>  
+12:44:35 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+12:44:35 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+12:44:35 [WARNING] :>  
+12:44:35 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+12:44:35 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+12:44:35 [WARNING] :>  
+12:44:35 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+12:44:35 [WARNING] :>  
+12:44:35 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+12:44:35 [WARNING] :>  
+12:44:35 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+12:44:35 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+12:44:37 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+12:44:37 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+12:44:37 [WARNING] Forced host server pvp is not defined
+12:44:37 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+12:44:37 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:37 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:37 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:37 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:37 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:37 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+12:44:37 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+12:44:37 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+12:44:37 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+12:44:38 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+12:44:38 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+12:44:38 [INFO] Listening on /127.0.0.1:25577
+12:44:39 [INFO] [EaglercraftXBungee] Loaded certificate: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+12:49:32 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55078]: Connected via websocket
+12:49:32 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55078]: Origin header is http://localhost:8081
+12:49:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55078]: Logged in as 'De_monke035'
+12:49:33 [INFO] [De_monke035] -> UpstreamBridge has connected
+12:49:33 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+12:53:54 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+12:53:54 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+12:53:54 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+12:59:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:32878]: Connected via websocket
+12:59:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:32878]: Origin header is http://localhost:8081
+12:59:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:32878]: Logged in as 'Wawusnipe'
+12:59:20 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+12:59:20 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+12:59:30 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+12:59:30 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+13:04:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43148]: Connected via websocket
+13:04:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43148]: Origin header is http://localhost:8081
+13:04:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43148]: Logged in as 'De_monke035'
+13:04:14 [INFO] [De_monke035] -> UpstreamBridge has connected
+13:04:14 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+13:04:36 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40510]: Connected via websocket
+13:04:36 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40510]: Origin header is http://localhost:8081
+13:04:36 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40510]: Logged in as 'Wawusnipe'
+13:04:36 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+13:04:36 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+13:13:56 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+13:13:56 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+13:14:09 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+13:14:09 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+13:14:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60998]: Connected via websocket
+13:14:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60998]: Origin header is http://localhost:8081
+13:14:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60998]: Logged in as 'Wawusnipe'
+13:14:54 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+13:14:54 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+13:15:09 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+13:15:09 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+13:16:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54424]: Connected via websocket
+13:16:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54424]: Origin header is http://localhost:8081
+13:16:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54424]: Logged in as 'Mcbatgamer'
+13:16:13 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+13:16:13 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+13:18:11 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+13:18:11 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+13:18:11 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+13:18:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48654]: Connected via websocket
+13:18:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48654]: Origin header is http://localhost:8081
+13:18:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48654]: Logged in as 'Mcbatgamer'
+13:18:54 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+13:18:54 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+13:20:39 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+13:20:39 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+13:20:39 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+13:27:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52794]: Connected via websocket
+13:27:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52794]: Origin header is http://localhost:8081
+13:27:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52794]: Logged in as 'Mcbatgamer'
+13:27:16 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+13:27:16 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+13:27:18 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+13:27:18 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+13:31:26 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34390]: Connected via websocket
+13:31:26 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34390]: Origin header is http://localhost:8081
+13:31:26 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34390]: Logged in as 'Wawusnipe'
+13:31:26 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+13:31:26 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+13:32:55 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+13:32:55 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+13:37:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50948]: Connected via websocket
+13:37:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50948]: Origin header is http://localhost:8081
+13:37:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:50948]: Logged in as 'De_monke035'
+13:37:58 [INFO] [De_monke035] -> UpstreamBridge has connected
+13:37:58 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+13:43:33 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+13:43:33 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+13:47:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34780]: Connected via websocket
+13:47:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34780]: Origin header is http://localhost:8081
+13:47:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34780]: Logged in as 'De_monke035'
+13:47:06 [INFO] [De_monke035] -> UpstreamBridge has connected
+13:47:06 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+13:55:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41270]: Connected via websocket
+13:55:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41270]: Origin header is http://localhost:8081
+13:55:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41270]: Logged in as 'Wawusnipe'
+13:55:15 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+13:55:15 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+13:59:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40546]: Connected via websocket
+13:59:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40546]: Origin header is http://localhost:8081
+13:59:06 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40546]: Logged in as '845'
+13:59:06 [INFO] [845] -> UpstreamBridge has connected
+13:59:06 [INFO] [845] <-> ServerConnector [lobby] has connected
+14:02:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51522]: Connected via websocket
+14:02:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51522]: Origin header is http://localhost:8081
+14:02:00 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51522]: Logged in as 'Mcbatgamer'
+14:02:00 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+14:02:00 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+14:07:44 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+14:07:44 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+14:07:44 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+14:13:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57474]: Connected via websocket
+14:13:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57474]: Origin header is http://localhost:8081
+14:13:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57474]: Logged in as 'Mcbatgamer'
+14:13:21 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+14:13:21 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+14:24:16 [INFO] [845] -> UpstreamBridge has disconnected
+14:24:16 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+14:27:09 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55868]: Connected via websocket
+14:27:09 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55868]: Origin header is http://localhost:8081
+14:27:10 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55868]: Logged in as 'domi_momi'
+14:27:10 [INFO] [domi_momi] -> UpstreamBridge has connected
+14:27:10 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+14:27:39 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46676]: Connected via websocket
+14:27:39 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46676]: Origin header is http://localhost:8081
+14:27:39 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46676]: Logged in as 'Watcher'
+14:27:39 [INFO] [Watcher] -> UpstreamBridge has connected
+14:27:39 [INFO] [Watcher] <-> ServerConnector [lobby] has connected
+14:28:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39158]: Connected via websocket
+14:28:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39158]: Origin header is http://localhost:8081
+14:28:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39158]: Logged in as '845'
+14:28:47 [INFO] [845] -> UpstreamBridge has connected
+14:28:47 [INFO] [845] <-> ServerConnector [lobby] has connected
+14:29:16 [INFO] [Watcher] -> UpstreamBridge has disconnected
+14:29:16 [INFO] [Watcher] <-> DownstreamBridge <-> [lobby] has disconnected
+14:33:13 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+14:33:13 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+14:34:48 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+14:34:48 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+14:34:48 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+14:38:16 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+14:38:16 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+14:39:57 [INFO] [845] -> UpstreamBridge has disconnected
+14:39:57 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+14:43:34 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59236]: Connected via websocket
+14:43:34 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59236]: Origin header is http://localhost:8081
+14:43:34 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:59236]: Logged in as '845'
+14:43:34 [INFO] [845] -> UpstreamBridge has connected
+14:43:34 [INFO] [845] <-> ServerConnector [lobby] has connected
+14:44:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48452]: Connected via websocket
+14:44:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48452]: Origin header is http://localhost:8081
+14:44:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48452]: Logged in as 'Mcbatgamer'
+14:44:21 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+14:44:21 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+14:44:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35126]: Connected via websocket
+14:44:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35126]: Origin header is http://localhost:8081
+14:44:23 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35126]: Logged in as 'De_monke035'
+14:44:23 [INFO] [De_monke035] -> UpstreamBridge has connected
+14:44:23 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+14:44:23 [INFO] [De_monke035] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+14:44:23 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+14:44:23 [INFO] [De_monke035] <-> ServerConnector [lobby] has disconnected
+14:44:26 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35128]: Connected via websocket
+14:44:26 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35128]: Origin header is http://localhost:8081
+14:44:26 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35128]: Logged in as 'De_monke035'
+14:44:26 [INFO] [De_monke035] -> UpstreamBridge has connected
+14:44:26 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+14:44:26 [INFO] [De_monke035] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+14:44:26 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+14:44:26 [INFO] [De_monke035] <-> ServerConnector [lobby] has disconnected
+14:44:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35132]: Connected via websocket
+14:44:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35132]: Origin header is http://localhost:8081
+14:44:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35132]: Logged in as 'De_monke035'
+14:44:29 [INFO] [De_monke035] -> UpstreamBridge has connected
+14:44:29 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+14:44:29 [INFO] [De_monke035] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+14:44:29 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+14:44:29 [INFO] [De_monke035] <-> ServerConnector [lobby] has disconnected
+14:44:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51698]: Connected via websocket
+14:44:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51698]: Origin header is http://localhost:8081
+14:44:40 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51698]: Logged in as 'De_monke035'
+14:44:40 [INFO] [De_monke035] -> UpstreamBridge has connected
+14:44:40 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+14:44:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48782]: Connected via websocket
+14:44:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48782]: Origin header is http://localhost:8081
+14:44:42 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48782]: Logged in as 'Mallow'
+14:44:42 [INFO] [Mallow] -> UpstreamBridge has connected
+14:44:42 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+14:44:42 [INFO] [Mallow] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+14:44:42 [INFO] [Mallow] -> UpstreamBridge has disconnected
+14:44:42 [INFO] [Mallow] <-> ServerConnector [lobby] has disconnected
+14:44:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48798]: Connected via websocket
+14:44:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48798]: Origin header is http://localhost:8081
+14:44:45 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48798]: Logged in as 'Mallow'
+14:44:45 [INFO] [Mallow] -> UpstreamBridge has connected
+14:44:45 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+14:44:45 [INFO] [Mallow] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+14:44:45 [INFO] [Mallow] -> UpstreamBridge has disconnected
+14:44:45 [INFO] [Mallow] <-> ServerConnector [lobby] has disconnected
+14:44:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48814]: Connected via websocket
+14:44:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48814]: Origin header is http://localhost:8081
+14:44:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48814]: Logged in as 'Mallow'
+14:44:48 [INFO] [Mallow] -> UpstreamBridge has connected
+14:44:48 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+14:44:48 [INFO] [Mallow] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+14:44:48 [INFO] [Mallow] -> UpstreamBridge has disconnected
+14:44:48 [INFO] [Mallow] <-> ServerConnector [lobby] has disconnected
+14:45:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58962]: Connected via websocket
+14:45:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58962]: Origin header is http://localhost:8081
+14:45:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58962]: Logged in as 'Mallow'
+14:45:16 [INFO] [Mallow] -> UpstreamBridge has connected
+14:45:16 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+14:48:24 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+14:48:24 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+14:48:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38042]: Connected via websocket
+14:48:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38042]: Origin header is http://localhost:8081
+14:48:50 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38042]: Logged in as 'De_monke035'
+14:48:50 [INFO] [De_monke035] -> UpstreamBridge has connected
+14:48:50 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+14:49:37 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36962]: Connected via websocket
+14:49:37 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36962]: Origin header is http://localhost:8081
+14:49:37 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:36962]: Logged in as 'Wawusnipe'
+14:49:37 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+14:49:37 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+14:54:49 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+14:54:49 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+14:57:36 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+14:57:36 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+15:02:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56646]: Connected via websocket
+15:02:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56646]: Origin header is http://localhost:8081
+15:02:47 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56646]: Logged in as 'Wawusnipe'
+15:02:47 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+15:02:47 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+15:03:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33690]: Connected via websocket
+15:03:11 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33690]: Origin header is http://localhost:8081
+15:03:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33690]: Logged in as 'De_monke035'
+15:03:12 [INFO] [De_monke035] -> UpstreamBridge has connected
+15:03:12 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+15:14:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53336]: Connected via websocket
+15:14:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53336]: Origin header is http://localhost:8081
+15:14:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53336]: Logged in as 'Watcher'
+15:14:28 [INFO] [Watcher] -> UpstreamBridge has connected
+15:14:28 [INFO] [Watcher] <-> ServerConnector [lobby] has connected
+15:18:12 [INFO] [Watcher] -> UpstreamBridge has disconnected
+15:18:12 [INFO] [Watcher] <-> DownstreamBridge <-> [lobby] has disconnected
+15:18:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45422]: Connected via websocket
+15:18:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45422]: Origin header is http://localhost:8081
+15:18:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:45422]: Logged in as 'Watcher'
+15:18:14 [INFO] [Watcher] -> UpstreamBridge has connected
+15:18:14 [INFO] [Watcher] <-> ServerConnector [lobby] has connected
+15:18:52 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+15:18:52 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+15:20:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33898]: Connected via websocket
+15:20:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33898]: Origin header is http://localhost:8081
+15:20:33 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33898]: Logged in as 'De_monke035'
+15:20:33 [INFO] [De_monke035] -> UpstreamBridge has connected
+15:20:33 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+15:27:36 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+15:27:36 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+15:31:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34470]: Connected via websocket
+15:31:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34470]: Origin header is http://localhost:8081
+15:31:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:34470]: Logged in as 'Wawusnipe'
+15:31:21 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+15:31:21 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+15:38:42 [INFO] [Watcher] -> UpstreamBridge has disconnected
+15:38:42 [INFO] [Watcher] <-> DownstreamBridge <-> [lobby] has disconnected
+15:39:04 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+15:39:04 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+15:39:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35268]: Connected via websocket
+15:39:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35268]: Origin header is http://localhost:8081
+15:39:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35268]: Logged in as 'Mcbatgamer'
+15:39:08 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+15:39:08 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+15:42:39 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+15:42:39 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+15:42:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53946]: Connected via websocket
+15:42:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53946]: Origin header is http://localhost:8081
+15:42:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:53946]: Logged in as 'domi_momi'
+15:42:58 [INFO] [domi_momi] -> UpstreamBridge has connected
+15:42:58 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+15:43:02 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+15:43:02 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+15:43:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48884]: Connected via websocket
+15:43:14 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48884]: Origin header is http://localhost:8081
+15:43:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48884]: Logged in as 'domi_momi'
+15:43:15 [INFO] [domi_momi] -> UpstreamBridge has connected
+15:43:15 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+15:43:48 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+15:43:48 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+15:44:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58050]: Connected via websocket
+15:44:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58050]: Origin header is http://localhost:8081
+15:44:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:58050]: Logged in as 'domi_momi'
+15:44:01 [INFO] [domi_momi] -> UpstreamBridge has connected
+15:44:01 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+15:54:01 [INFO] [845] -> UpstreamBridge has disconnected
+15:54:01 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+15:54:16 [INFO] [Mallow] -> UpstreamBridge has disconnected
+15:54:16 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+15:54:48 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+15:54:48 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+15:54:59 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+15:54:59 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+15:55:17 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+15:55:17 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+15:59:04 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47318]: Connected via websocket
+15:59:04 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47318]: Origin header is http://localhost:8081
+15:59:04 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47318]: Logged in as 'De_monke035'
+15:59:04 [INFO] [De_monke035] -> UpstreamBridge has connected
+15:59:04 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+15:59:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57242]: Connected via websocket
+15:59:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57242]: Origin header is http://localhost:8081
+15:59:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57242]: Logged in as 'Wawusnipe'
+15:59:44 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+15:59:44 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+15:59:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57250]: Connected via websocket
+15:59:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57250]: Origin header is http://localhost:8081
+15:59:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57250]: Logged in as 'domi_momi'
+15:59:48 [INFO] [domi_momi] -> UpstreamBridge has connected
+15:59:48 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+15:59:58 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+15:59:58 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+16:05:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35354]: Connected via websocket
+16:05:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35354]: Origin header is http://localhost:8081
+16:05:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35354]: Logged in as 'Wawusnipe'
+16:05:46 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+16:05:46 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+16:11:09 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54270]: Connected via websocket
+16:11:09 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54270]: Origin header is http://localhost:8081
+16:11:09 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54270]: Logged in as '845'
+16:11:09 [INFO] [845] -> UpstreamBridge has connected
+16:11:09 [INFO] [845] <-> ServerConnector [lobby] has connected
+16:13:33 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+16:13:33 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+16:15:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49956]: Connected via websocket
+16:15:38 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49956]: Origin header is http://localhost:8081
+16:15:39 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49956]: Logged in as 'Mallow'
+16:15:39 [INFO] [Mallow] -> UpstreamBridge has connected
+16:15:39 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+16:15:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46124]: Connected via websocket
+16:15:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46124]: Origin header is http://localhost:8081
+16:15:48 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:46124]: Logged in as 'Angel'
+16:15:48 [INFO] [Angel] -> UpstreamBridge has connected
+16:15:48 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+16:15:55 [INFO] [Angel] -> UpstreamBridge has disconnected
+16:15:55 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+16:16:30 [INFO] [845] -> UpstreamBridge has disconnected
+16:16:30 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+16:16:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40418]: Connected via websocket
+16:16:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40418]: Origin header is http://localhost:8081
+16:16:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40418]: Logged in as '845'
+16:16:44 [INFO] [845] -> UpstreamBridge has connected
+16:16:44 [INFO] [845] <-> ServerConnector [lobby] has connected
+16:18:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35020]: Connected via websocket
+16:18:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35020]: Origin header is http://localhost:8081
+16:18:46 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35020]: Logged in as 'Angel'
+16:18:46 [INFO] [Angel] -> UpstreamBridge has connected
+16:18:46 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+16:21:25 [INFO] [Angel] -> UpstreamBridge has disconnected
+16:21:25 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+16:25:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40878]: Connected via websocket
+16:25:52 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40878]: Origin header is http://localhost:8081
+16:25:53 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40878]: Logged in as 'De_monke035'
+16:25:53 [INFO] [De_monke035] -> UpstreamBridge has connected
+16:25:53 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+16:30:08 [INFO] [845] -> UpstreamBridge has disconnected
+16:30:08 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+16:30:13 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+16:30:13 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+16:30:14 [INFO] [Mallow] -> UpstreamBridge has disconnected
+16:30:14 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+16:30:44 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+16:30:44 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+16:30:45 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+16:30:45 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+16:32:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33402]: Connected via websocket
+16:32:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33402]: Origin header is http://localhost:8081
+16:32:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33402]: Logged in as 'De_monke035'
+16:32:31 [INFO] [De_monke035] -> UpstreamBridge has connected
+16:32:31 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+16:34:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43764]: Connected via websocket
+16:34:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43764]: Origin header is http://localhost:8081
+16:34:29 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43764]: Logged in as 'Wawusnipe'
+16:34:29 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+16:34:29 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+16:35:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33226]: Connected via websocket
+16:35:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33226]: Origin header is http://localhost:8081
+16:35:32 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33226]: Logged in as 'domi_momi'
+16:35:32 [INFO] [domi_momi] -> UpstreamBridge has connected
+16:35:32 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+16:35:38 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+16:35:38 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+16:36:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44604]: Connected via websocket
+16:36:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44604]: Origin header is http://localhost:8081
+16:36:31 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44604]: Logged in as '845'
+16:36:31 [INFO] [845] -> UpstreamBridge has connected
+16:36:31 [INFO] [845] <-> ServerConnector [lobby] has connected
+16:45:11 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+16:45:11 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+16:45:11 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+16:46:47 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+16:46:47 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+16:58:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44414]: Connected via websocket
+16:58:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44414]: Origin header is http://localhost:8081
+16:58:17 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44414]: Logged in as 'domi_momi'
+16:58:17 [INFO] [domi_momi] -> UpstreamBridge has connected
+16:58:17 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+16:58:43 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+16:58:43 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+16:59:05 [INFO] [845] -> UpstreamBridge has disconnected
+16:59:05 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+17:03:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60626]: Connected via websocket
+17:03:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60626]: Origin header is http://localhost:8081
+17:03:41 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:60626]: Logged in as 'Mcbatgamer'
+17:03:41 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+17:03:41 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+17:10:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55440]: Connected via websocket
+17:10:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55440]: Origin header is http://localhost:8081
+17:10:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55440]: Logged in as 'domi_momi'
+17:10:03 [INFO] [domi_momi] -> UpstreamBridge has connected
+17:10:03 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+17:11:58 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+17:11:58 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+17:15:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37558]: Connected via websocket
+17:15:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37558]: Origin header is http://localhost:8081
+17:15:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:37558]: Logged in as 'Wawusnipe'
+17:15:08 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+17:15:08 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+17:19:27 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+17:19:27 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+17:20:24 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+17:20:24 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+17:20:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39444]: Connected via websocket
+17:20:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39444]: Origin header is http://localhost:8081
+17:20:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39444]: Logged in as 'Wawusnipe'
+17:20:27 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+17:20:27 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+17:20:31 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+17:20:31 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+17:22:30 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47916]: Connected via websocket
+17:22:30 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47916]: Origin header is http://localhost:8081
+17:22:30 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:47916]: Logged in as 'Wawusnipe'
+17:22:30 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+17:22:30 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+17:25:25 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+17:25:25 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+17:39:10 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41030]: Connected via websocket
+17:39:10 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41030]: Origin header is http://localhost:8081
+17:39:10 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:41030]: Logged in as 'Mallow'
+17:39:10 [INFO] [Mallow] -> UpstreamBridge has connected
+17:39:10 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+17:39:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42678]: Connected via websocket
+17:39:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42678]: Origin header is http://localhost:8081
+17:39:13 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42678]: Logged in as 'Angel'
+17:39:13 [INFO] [Angel] -> UpstreamBridge has connected
+17:39:13 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+17:39:13 [INFO] [Angel] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+17:39:13 [INFO] [Angel] -> UpstreamBridge has disconnected
+17:39:13 [INFO] [Angel] <-> ServerConnector [lobby] has disconnected
+17:39:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42686]: Connected via websocket
+17:39:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42686]: Origin header is http://localhost:8081
+17:39:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42686]: Logged in as 'Angel'
+17:39:16 [INFO] [Angel] -> UpstreamBridge has connected
+17:39:16 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+17:39:16 [INFO] [Angel] disconnected with: §f§cKicked whilst connecting to lobby: §fConnection throttled! Please wait before reconnecting.
+17:39:16 [INFO] [Angel] -> UpstreamBridge has disconnected
+17:39:16 [INFO] [Angel] <-> ServerConnector [lobby] has disconnected
+17:39:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42688]: Connected via websocket
+17:39:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42688]: Origin header is http://localhost:8081
+17:39:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:42688]: Logged in as 'Angel'
+17:39:21 [INFO] [Angel] -> UpstreamBridge has connected
+17:39:21 [INFO] [Angel] <-> ServerConnector [lobby] has connected
+17:43:46 [INFO] [Angel] -> UpstreamBridge has disconnected
+17:43:46 [INFO] [Angel] <-> DownstreamBridge <-> [lobby] has disconnected
+17:43:51 [INFO] [Mallow] -> UpstreamBridge has disconnected
+17:43:51 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+18:04:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44666]: Connected via websocket
+18:04:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44666]: Origin header is http://localhost:8081
+18:04:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:44666]: Logged in as 'Mallow'
+18:04:08 [INFO] [Mallow] -> UpstreamBridge has connected
+18:04:08 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+18:08:34 [INFO] [Mallow] -> UpstreamBridge has disconnected
+18:08:34 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+18:19:25 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54110]: Connected via websocket
+18:19:25 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54110]: Origin header is http://localhost:8081
+18:19:26 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:54110]: Logged in as 'Mallow'
+18:19:26 [INFO] [Mallow] -> UpstreamBridge has connected
+18:19:26 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+18:22:00 [INFO] [Mallow] -> UpstreamBridge has disconnected
+18:22:00 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+18:23:00 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:23:00 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:23:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51358]: Connected via websocket
+18:23:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51358]: Origin header is http://localhost:8081
+18:23:02 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51358]: Logged in as 'Mcbatgamer'
+18:23:02 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:23:02 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:23:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51292]: Connected via websocket
+18:23:15 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51292]: Origin header is http://localhost:8081
+18:23:16 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:51292]: Logged in as 'Mallow'
+18:23:16 [INFO] [Mallow] -> UpstreamBridge has connected
+18:23:16 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+18:26:11 [INFO] [Mcbatgamer] disconnected with: §fTimed out
+18:26:11 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:26:11 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:27:32 [INFO] [Mallow] -> UpstreamBridge has disconnected
+18:27:32 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+18:29:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35082]: Connected via websocket
+18:29:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35082]: Origin header is http://localhost:8081
+18:29:54 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35082]: Logged in as 'Mallow'
+18:29:54 [INFO] [Mallow] -> UpstreamBridge has connected
+18:29:54 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+18:31:08 [INFO] [Mallow] -> UpstreamBridge has disconnected
+18:31:08 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+18:33:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57630]: Connected via websocket
+18:33:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57630]: Origin header is http://localhost:8081
+18:33:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57630]: Logged in as 'Mcbatgamer'
+18:33:03 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:33:03 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:39:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43428]: Connected via websocket
+18:39:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43428]: Origin header is http://localhost:8081
+18:39:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:43428]: Logged in as 'Wawusnipe'
+18:39:28 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+18:39:28 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+18:39:38 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+18:39:38 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+18:41:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33736]: Connected via websocket
+18:41:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33736]: Origin header is http://localhost:8081
+18:41:12 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:33736]: Logged in as 'Wawusnipe'
+18:41:12 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+18:41:12 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+18:41:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56180]: Connected via websocket
+18:41:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56180]: Origin header is http://localhost:8081
+18:41:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:56180]: Logged in as 'De_monke035'
+18:41:44 [INFO] [De_monke035] -> UpstreamBridge has connected
+18:41:44 [INFO] [De_monke035] <-> ServerConnector [lobby] has connected
+18:43:11 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+18:43:11 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:43:11 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:44:34 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+18:44:34 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+18:44:40 [INFO] [De_monke035] -> UpstreamBridge has disconnected
+18:44:40 [INFO] [De_monke035] <-> DownstreamBridge <-> [lobby] has disconnected
+18:45:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35996]: Connected via websocket
+18:45:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35996]: Origin header is http://localhost:8081
+18:45:03 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35996]: Logged in as 'Wawusnipe'
+18:45:03 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+18:45:03 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+18:45:18 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+18:45:18 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+18:47:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39082]: Connected via websocket
+18:47:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39082]: Origin header is http://localhost:8081
+18:47:08 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:39082]: Logged in as 'Mcbatgamer'
+18:47:08 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+18:47:08 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+18:49:11 [INFO] [Mcbatgamer] disconnected with: §f§cProxy lost connection to server.
+18:49:11 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+18:49:11 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+18:55:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49574]: Connected via websocket
+18:55:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49574]: Origin header is http://localhost:8081
+18:55:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:49574]: Logged in as 'Mallow'
+18:55:24 [INFO] [Mallow] -> UpstreamBridge has connected
+18:55:24 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+18:57:07 [INFO] [Mallow] -> UpstreamBridge has disconnected
+18:57:07 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+20:10:32 [INFO] Using mbed TLS based native cipher.
+20:10:32 [INFO] Using zlib based native compressor.
+20:10:32 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+20:10:32 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+20:10:32 [INFO] Epoll is working, utilising it!
+20:10:32 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+20:10:32 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+20:10:32 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+20:10:32 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+20:10:32 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+20:10:32 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+20:10:33 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:33 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:33 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:33 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:33 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:33 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:33 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+20:10:33 [WARNING] :>  
+20:10:33 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+20:10:33 [WARNING] :>  
+20:10:33 [WARNING] :>  This plugin wasn't tested to be 'working'
+20:10:33 [WARNING] :>  with ANY version of BungeeCord (and forks)
+20:10:33 [WARNING] :>  apart from the versions listed below:
+20:10:33 [WARNING] :>  
+20:10:33 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+20:10:33 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+20:10:33 [WARNING] :>  
+20:10:33 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+20:10:33 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+20:10:33 [WARNING] :>  
+20:10:33 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+20:10:33 [WARNING] :>  
+20:10:33 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+20:10:33 [WARNING] :>  
+20:10:33 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+20:10:33 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+20:10:35 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+20:10:35 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+20:10:35 [WARNING] Forced host server pvp is not defined
+20:10:35 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+20:10:35 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:35 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:35 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:35 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:35 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:35 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+20:10:35 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+20:10:35 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+20:10:35 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+20:10:36 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+20:10:36 [INFO] [EaglercraftXBungee] Loaded certificate: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+20:10:36 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+20:10:36 [INFO] Listening on /127.0.0.1:25577
+20:14:25 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspaces/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+20:14:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55464]: Connected via websocket
+20:14:27 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55464]: Origin header is http://localhost:8081
+20:14:28 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:55464]: Logged in as 'Mcbatgamer'
+20:14:28 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+20:14:28 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+20:18:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40620]: Connected via websocket
+20:18:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40620]: Origin header is http://localhost:8081
+20:18:24 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40620]: Logged in as 'Wawusnipe'
+20:18:24 [INFO] [Wawusnipe] -> UpstreamBridge has connected
+20:18:24 [INFO] [Wawusnipe] <-> ServerConnector [lobby] has connected
+20:19:19 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+20:19:19 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+20:19:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38220]: Connected via websocket
+20:19:20 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38220]: Origin header is http://localhost:8081
+20:19:21 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:38220]: Logged in as 'Mcbatgamer'
+20:19:21 [INFO] [Mcbatgamer] -> UpstreamBridge has connected
+20:19:21 [INFO] [Mcbatgamer] <-> ServerConnector [lobby] has connected
+20:22:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52754]: Connected via websocket
+20:22:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52754]: Origin header is http://localhost:8081
+20:22:44 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:52754]: Logged in as 'Mallow'
+20:22:44 [INFO] [Mallow] -> UpstreamBridge has connected
+20:22:44 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+20:23:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57188]: Connected via websocket
+20:23:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57188]: Origin header is http://localhost:8081
+20:23:43 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:57188]: Logged in as '845'
+20:23:43 [INFO] [845] -> UpstreamBridge has connected
+20:23:43 [INFO] [845] <-> ServerConnector [lobby] has connected
+20:26:10 [INFO] [Mallow] -> UpstreamBridge has disconnected
+20:26:10 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+20:26:59 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35950]: Connected via websocket
+20:26:59 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35950]: Origin header is http://localhost:8081
+20:26:59 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:35950]: Logged in as 'Mallow'
+20:26:59 [INFO] [Mallow] -> UpstreamBridge has connected
+20:26:59 [INFO] [Mallow] <-> ServerConnector [lobby] has connected
+20:55:10 [INFO] [Mcbatgamer] -> UpstreamBridge has disconnected
+20:55:10 [INFO] [Mcbatgamer] <-> DownstreamBridge <-> [lobby] has disconnected
+20:55:12 [INFO] [Mallow] -> UpstreamBridge has disconnected
+20:55:12 [INFO] [Mallow] <-> DownstreamBridge <-> [lobby] has disconnected
+20:55:14 [INFO] [845] -> UpstreamBridge has disconnected
+20:55:14 [INFO] [845] <-> DownstreamBridge <-> [lobby] has disconnected
+20:55:15 [INFO] [Wawusnipe] -> UpstreamBridge has disconnected
+20:55:15 [INFO] [Wawusnipe] <-> DownstreamBridge <-> [lobby] has disconnected
+20:56:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40030]: Connected via websocket
+20:56:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40030]: Origin header is http://localhost:8081
+20:56:01 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:40030]: Logged in as 'domi_momi'
+20:56:01 [INFO] [domi_momi] -> UpstreamBridge has connected
+20:56:01 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+20:56:05 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+20:56:05 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
+21:04:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48622]: Connected via websocket
+21:04:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48622]: Origin header is http://localhost:8081
+21:04:58 [INFO] [EaglercraftXBungee] [/0:0:0:0:0:0:0:1:48622]: Logged in as 'domi_momi'
+21:04:58 [INFO] [domi_momi] -> UpstreamBridge has connected
+21:04:58 [INFO] [domi_momi] <-> ServerConnector [lobby] has connected
+21:07:15 [INFO] [domi_momi] -> UpstreamBridge has disconnected
+21:07:15 [INFO] [domi_momi] <-> DownstreamBridge <-> [lobby] has disconnected
